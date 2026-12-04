@@ -45,7 +45,7 @@ const SODE_COURSE_OPTIONS: FormCourseOption[] = [
   },
   {
     value: "CERTIFICATE",
-    label: "Executive Post Graduate Certificate in Generative AI & Agentic AI",
+    label: "Professional Certificate Programme in Fintech in the Age of AI",
   },
   {
     value: "CERTIFICATE",

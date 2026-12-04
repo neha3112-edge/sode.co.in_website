@@ -217,8 +217,8 @@ const DEFAULT_COURSE_OPTIONS: FormCourseOption[] = [
   },
   {
     value: "CERTIFICATE",
-    label: "Executive Post Graduate Certificate in Generative AI & Agentic AI",
-    brochureUrl: "/assets/pdf/iitkgp_main_brochure.pdf",
+    label: "Professional Certificate Programme in Fintech in the Age of AI",
+    brochureUrl: "/assetIITKGP_Fintech_Bmain_brochure.pdf",
   },
   {
     value: "CERTIFICATE",
@@ -782,9 +782,8 @@ export default function FormWrapper({
               <div className="mt-2">
                 <a
                   href="tel:+917065777755"
-                  className={`inline-flex rounded-full px-5 py-1 text-sm font-semibold text-white transition ${
-                    phoneLinkClassName || "bg-[#c9232c] hover:bg-[#aa1c25]"
-                  }`}
+                  className={`inline-flex rounded-full px-5 py-1 text-sm font-semibold text-white transition ${phoneLinkClassName || "bg-[#c9232c] hover:bg-[#aa1c25]"
+                    }`}
                 >
                   +91 7065 7777 55
                 </a>

@@ -219,7 +219,7 @@ const DEFAULT_COURSE_OPTIONS: FormCourseOption[] = [
   },
   {
     value: "CERTIFICATE",
-    label: "Executive Post Graduate Certificate in Generative AI & Agentic AI",
+    label: "Professional Certificate Programme in Fintech in the Age of AI",
   },
   {
     value: "CERTIFICATE",
@@ -647,11 +647,10 @@ export default function FormWrapper({
 
   return (
     <div
-      className={`transition-all duration-300 ${
-        closing
+      className={`transition-all duration-300 ${closing
           ? "translate-y-2 scale-95 opacity-0"
           : "translate-y-0 scale-100 opacity-100"
-      }`}
+        }`}
     >
       {/* ===================================================
           FORM HEADER

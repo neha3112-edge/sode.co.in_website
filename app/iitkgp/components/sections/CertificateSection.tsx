@@ -28,8 +28,8 @@ type StatisticItem = {
 
 const IIT_KGP_COURSES: FormCourseOption[] = [
   {
-    value: "Executive Post Graduate Certificate in Generative AI & Agentic AI",
-    label: "Executive Post Graduate Certificate in Generative AI & Agentic AI",
+    value: "Professional Certificate Programme in Fintech in the Age of AI",
+    label: "Professional Certificate Programme in Fintech in the Age of AI",
   },
 ];
 

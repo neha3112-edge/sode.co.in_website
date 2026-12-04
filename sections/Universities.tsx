@@ -88,7 +88,7 @@ const SODE_COURSE_OPTIONS: FormCourseOption[] = [
   },
   {
     value: "CERTIFICATE",
-    label: "Executive Post Graduate Certificate in Generative AI & Agentic AI",
+    label: "Professional Certificate Programme in Fintech in the Age of AI",
   },
   {
     value: "CERTIFICATE",
@@ -338,11 +338,10 @@ export function Universities() {
               <div
                 key={index}
                 onClick={() => selectUniversity(index)}
-                className={`p-1 h-16 md:h-20 w-[calc(50%-8px)] sm:w-[calc(33.33%-12px)] md:w-[calc(20%-16px)] flex items-center justify-center bg-white rounded-xl border cursor-pointer hover:shadow-xs transition-all duration-300 select-none ${
-                  isActive
+                className={`p-1 h-16 md:h-20 w-[calc(50%-8px)] sm:w-[calc(33.33%-12px)] md:w-[calc(20%-16px)] flex items-center justify-center bg-white rounded-xl border cursor-pointer hover:shadow-xs transition-all duration-300 select-none ${isActive
                     ? "border-[#1d3557] border shadow-xs ring-1 ring-[#1d3557]/10"
                     : "border-slate-200 hover:border-slate-300"
-                }`}
+                  }`}
               >
                 <div className="relative w-full h-full">
                   <Image
@@ -472,9 +471,8 @@ export function Universities() {
               key={university.name}
               type="button"
               onClick={() => selectUniversity(index)}
-              className={`w-2 h-2 rounded-full transition-all duration-300 cursor-pointer ${
-                index === activeUni ? "bg-[#1d3557] scale-110" : "bg-slate-300"
-              }`}
+              className={`w-2 h-2 rounded-full transition-all duration-300 cursor-pointer ${index === activeUni ? "bg-[#1d3557] scale-110" : "bg-slate-300"
+                }`}
               aria-label={`Go to university ${index + 1}`}
             />
           ))}

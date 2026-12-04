@@ -82,7 +82,7 @@ const SODE_COURSE_OPTIONS: FormCourseOption[] = [
   },
   {
     value: "CERTIFICATE",
-    label: "Executive Post Graduate Certificate in Generative AI & Agentic AI",
+    label: "Professional Certificate Programme in Fintech in the Age of AI",
   },
   {
     value: "CERTIFICATE",
@@ -274,13 +274,13 @@ const programs = [
     category: "certification",
     image: "/assets/images/certification-4.webp",
     logo: "/assets/images/iitkgp-logo.jpg",
-    title: "Executive Post Graduate Certificate in Generative AI & Agentic AI",
+    title: "Professional Certificate Programme in Fintech in the Age of AI",
     university: "IIT Kharagpur",
     description:
-      "This Generative AI certification is for early-career professionals who wish to transition through an AI and data science course.",
+      "This Fintechve AI certification is for early-career professionals who wish to transition through an AI and data science course.",
     duration: "6 Month",
     eligibility: "Bachelors or Master’s Degree",
-    brochureUrl: "/assets/pdf/iitkgp_main_brochure.pdf",
+    brochureUrl: "/assets/pdf/IITKGP_Fintech_Brochure.pdf",
   },
   {
     category: "certification",
@@ -494,8 +494,8 @@ export function PremiumPrograms() {
                 type="button"
                 onClick={() => setActiveTab(tab.id)}
                 className={`px-5 py-2.5 rounded-full font-bold text-xs md:text-sm transition-all duration-300 cursor-pointer border select-none ${isActive
-                    ? "bg-[#A66E38] text-white border-transparent shadow-[0_4px_12px_rgba(166,110,56,0.3)]"
-                    : "bg-white text-gray-700 border-gray-300 hover:bg-gray-50"
+                  ? "bg-[#A66E38] text-white border-transparent shadow-[0_4px_12px_rgba(166,110,56,0.3)]"
+                  : "bg-white text-gray-700 border-gray-300 hover:bg-gray-50"
                   }`}
               >
                 {tab.label}

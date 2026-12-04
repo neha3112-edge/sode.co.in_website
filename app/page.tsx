@@ -92,8 +92,8 @@ const SODE_COURSE_OPTIONS: FormCourseOption[] = [
   },
   {
     value: "CERTIFICATE",
-    label: "Executive Post Graduate Certificate in Generative AI & Agentic AI",
-    brochureUrl: "/assets/pdf/iitkgp_main_brochure.pdf",
+    label: "Professional Certificate Programme in Fintech in the Age of AI",
+    brochureUrl: "/assetsIITKGP_Fintech_Bain_brochure.pdf",
   },
   {
     value: "CERTIFICATE",
