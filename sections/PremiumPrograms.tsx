@@ -272,7 +272,7 @@ const programs = [
   },
   {
     category: "certification",
-    image: "/assets/images/certification-4.webp",
+    image: "/assets/images/fintech-img.jpeg",
     logo: "/assets/images/iitkgp-logo.jpg",
     title: "Professional Certificate Programme in Fintech in the Age of AI",
     university: "IIT Kharagpur",
