@@ -507,7 +507,7 @@ const programs = [
   },
   {
     category: "dual-degree",
-    image: "/assets/images/MBA + DBA - GGU.webp",
+    image: "/assets/images/MBA_DBA_GGU.webp",
     logo: "/assets/images/ggu-logo.jpg",
     title: "MBA + DBA",
     university: "Golden Gate University",
