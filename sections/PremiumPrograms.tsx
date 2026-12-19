@@ -27,54 +27,27 @@ const SODE_COURSE_OPTIONS: FormCourseOption[] = [
     value: "DBA",
     label: "DBA",
   },
-  {
-    value: "MBA+DBA",
-    label: "MBA + DBA",
-  },
 
   /* =========================
-     MASTER
-  ========================== */
-
-  {
-    value: "__MASTER__",
-    label: "Master ━━",
-    disabled: true,
-  },
-  {
-    value: "MBA",
-    label: "MBA",
-  },
-  {
-    value: "MSC",
-    label: "M.Sc. Data Science",
-  },
-  {
-    value: "MSC",
-    label: "M.Sc. Machine Learning & AI",
-  },
-  {
-    value: "DIPLOMA",
-    label: "Executive Diploma in Machine Learning & AI",
-  },
-
-  /* =========================
-     CERTIFICATION
+     CERTIFICATIONS
   ========================== */
 
   {
     value: "__CERTIFICATION__",
-    label: "Certification ━━",
+    label: "Certifications ━━",
     disabled: true,
   },
   {
     value: "CERTIFICATE",
-    label: "Professional Certificate Programme in HR Management and Analytics",
+    label: "Certificate Programme in Strategic AI for Business Professionals",
   },
   {
     value: "CERTIFICATE",
-    label:
-      "Professional Certificate Programme in Data Science with Generative AI",
+    label: "HRM & Analytics Professional Certificate",
+  },
+  {
+    value: "CERTIFICATE",
+    label: "Professional Certificate Programme in Data Science and Agentic AI",
   },
   {
     value: "CERTIFICATE",
@@ -99,12 +72,12 @@ const SODE_COURSE_OPTIONS: FormCourseOption[] = [
 
   {
     value: "__EXECUTIVE_PROGRAMS__",
-    label: "Executive Programs ━━",
+    label: "Executive Programmes ━━",
     disabled: true,
   },
   {
     value: "PG PROGRAMS",
-    label: "Executive Programme in Generative AI for Leaders",
+    label: "Executive Programme in Generative AI & Agentic AI for Leaders",
   },
   {
     value: "PG PROGRAMS",
@@ -113,6 +86,64 @@ const SODE_COURSE_OPTIONS: FormCourseOption[] = [
   {
     value: "PG PROGRAMS",
     label: "Chief Technology Officer & AI Leadership Programme",
+  },
+  {
+    value: "PG PROGRAMS",
+    label: "Chief Data & AI Officer Programme",
+  },
+
+  /* =========================
+     MASTERS
+  ========================== */
+
+  {
+    value: "__MASTER__",
+    label: "Masters ━━",
+    disabled: true,
+  },
+  {
+    value: "MBA",
+    label: "MBA",
+  },
+  {
+    value: "MSC",
+    label: "M.Sc. Data Science",
+  },
+  {
+    value: "MSC",
+    label: "M.Sc. Machine Learning & AI",
+  },
+
+  /* =========================
+     DIPLOMA
+  ========================== */
+
+  {
+    value: "__DIPLOMA__",
+    label: "Diploma ━━",
+    disabled: true,
+  },
+  {
+    value: "DIPLOMA",
+    label: "Executive Diploma in Machine Learning & Artificial Intelligence",
+  },
+  {
+    value: "DIPLOMA",
+    label: "Executive Diploma in Data Science & Artificial Intelligence",
+  },
+
+  /* =========================
+     DUAL DEGREE
+  ========================== */
+
+  {
+    value: "__DUAL_DEGREE__",
+    label: "Dual Degree ━━",
+    disabled: true,
+  },
+  {
+    value: "MBA+DBA",
+    label: "MBA + DBA",
   },
 ];
 
@@ -123,7 +154,7 @@ const SODE_COURSE_OPTIONS: FormCourseOption[] = [
 const tabs = [
   {
     id: "all",
-    label: "All Programs",
+    label: "All Programmes",
   },
   {
     id: "doctorate",
@@ -135,11 +166,19 @@ const tabs = [
   },
   {
     id: "executive",
-    label: "Executive Programs",
+    label: "Executive Programmes",
   },
   {
     id: "master",
-    label: "Master",
+    label: "Masters",
+  },
+  {
+    id: "diploma",
+    label: "Diploma",
+  },
+  {
+    id: "dual-degree",
+    label: "Dual Degree",
   },
 ];
 
@@ -162,7 +201,7 @@ const programs = [
       "Professionals can elevate their executive leadership capabilities with an elite online DBA. The business doctorate online through Golden Gate DBA drives strategic impact and growth.",
     duration: "27 Months",
     eligibility:
-      "Masters Degree or Bachelors Degree with 5+ years of work experience.",
+      "Master’s Degree or Bachelor’s Degree with 5+ years of work experience.",
     brochureUrl: "/assets/pdf/ggu_dba.pdf",
   },
   {
@@ -172,10 +211,10 @@ const programs = [
     title: "Doctor of Business Administration",
     university: "Rushford University",
     description:
-      "The program empowers executive leadership through Rushford DBA. This elite online DBA delivers strategic advantage through business doctorate online learning, which is globally recognised.",
+      "The programme empowers executive leadership through Rushford DBA. This elite online DBA delivers strategic advantage through business doctorate online learning, which is globally recognised.",
     duration: "36 Months",
     eligibility:
-      "Masters Degree or Bachelors Degree with 3+ years of work experience.",
+      "Master’s Degree or Bachelor’s Degree with 3+ years of work experience.",
     brochureUrl: "/assets/pdf/rushford_dba.pdf",
   },
   {
@@ -188,7 +227,7 @@ const programs = [
       "Professionals get an edge to elevate leadership through ESGCI's Online DBA. This business doctorate for working professionals helps them in pursuing executive, elite, strategic growth.",
     duration: "24 Months",
     eligibility:
-      "Masters Degree or Bachelor's Degree with 3+ years of work experience.",
+      "Master’s Degree or Bachelor’s Degree with 3+ years of work experience.",
     brochureUrl: "/assets/pdf/esgci_dba.pdf",
   },
   {
@@ -216,18 +255,6 @@ const programs = [
     eligibility: "Master's Degree",
     brochureUrl: "/assets/pdf/edgewood_dba.pdf",
   },
-  {
-    category: "doctorate",
-    image: "/assets/images/docrorate-6.png",
-    logo: "/assets/images/edgewood-logo.jpg",
-    title: "MBA + DBA",
-    university: "Edgewood University",
-    description:
-      "Learners accelerate executive leadership through Edgewood University Online MBA + DBA. This combined degree of online DBA and online MBA curates knowledge of business, finance and management.",
-    duration: "30 Months",
-    eligibility: "Bachelors degree",
-    brochureUrl: "/assets/pdf/edgewood_dba_mba.pdf",
-  },
 
   /* =========================
      CERTIFICATION PROGRAMS
@@ -235,27 +262,38 @@ const programs = [
 
   {
     category: "certification",
+    image: "/assets/images/Certificate Programme in Strategic AI for Business Professionals - IIMK.webp",
+    logo: "/assets/images/iim-logo.jpg",
+    title: "Certificate Programme in Strategic AI for Business Professionals",
+    university: "IIM Kozhikode",
+    description:
+      "The Certificate Programme in Strategic AI for Business Professionals by IIM Kozhikode equips business leaders with skills in Generative AI, Agentic AI, AI strategy, enterprise automation, governance and business transformation.",
+    duration: "6 Months",
+    eligibility: "Bachelor's degree with a minimum of 3 years of work experience",
+    brochureUrl: "/iimk/ai-strategic-course/assets/brochures/main_brochure.pdf",
+  },
+  {
+    category: "certification",
     image: "/assets/images/certification-1.webp",
     logo: "/assets/images/iim-logo.jpg",
-    title: "Professional Certificate Programme in HR Management and Analytics",
+    title: "HRM & Analytics Professional Certificate",
     university: "IIM Kozhikode",
     description:
       "The Online HR Analytics helps professionals to gain Hr Analytics certification and gain expertise in workforce decision making and people analytics certification from IIM Kozhikode.",
-    duration: "6 Month",
-    eligibility: "Bachelors degree (Min. 3 yr Work Exp)",
+    duration: "6 Months",
+    eligibility: "Bachelor’s degree (Min. 3 yr Work Exp)",
     brochureUrl: "/assets/pdf/iim_main_brochure.pdf",
   },
   {
     category: "certification",
     image: "/assets/images/certification-2.webp",
     logo: "/assets/images/iiitb-logo.jpg",
-    title:
-      "Professional Certificate Programme in Data Science with Generative AI",
+    title: "Professional Certificate Programme in Data Science and Agentic AI",
     university: "IIIT Bangalore",
     description:
-      "This Generative AI certification is for early-career professionals who wish to transition through an AI and data science course.",
-    duration: "6 Month",
-    eligibility: "Bachelors or Master’s Degree",
+      "The Professional Certificate Programme in Data Science and Agentic AI by IIIT Bangalore develops practical skills in Python, SQL, Machine Learning, Business Analytics, Generative AI and autonomous AI-powered applications.",
+    duration: "6 Months",
+    eligibility: "Bachelor's degree or final-year undergraduate students",
     brochureUrl: "/assets/pdf/IIITB_PCP_in_DS_with_GI.pdf",
   },
   {
@@ -266,8 +304,8 @@ const programs = [
     university: "IIIT Bangalore",
     description:
       "This helps to gain credentials in both artificial intelligence certification and data analytics certification, offering in-depth knowledge in Data Science and ML.",
-    duration: "6 Month",
-    eligibility: "Bachelors or Master’s Degree",
+    duration: "6 Months",
+    eligibility: "Bachelor’s or Master’s Degree",
     brochureUrl: "/assets/pdf/IIITB_EPGC_DS_AI.pdf",
   },
   {
@@ -277,21 +315,21 @@ const programs = [
     title: "Professional Certificate Programme in Fintech in the Age of AI",
     university: "IIT Kharagpur",
     description:
-      "This Fintechve AI certification is for early-career professionals who wish to transition through an AI and data science course.",
-    duration: "6 Month",
-    eligibility: "Bachelors or Master’s Degree",
+      "The Professional Certificate Programme in Fintech in the Age of AI by IIT Kharagpur helps professionals understand AI-driven financial services, digital banking, blockchain, fintech innovation, risk management and financial product development.",
+    duration: "6 Months",
+    eligibility: "Bachelor's or Master's degree",
     brochureUrl: "/assets/pdf/IITKGP_Fintech_Brochure.pdf",
   },
   {
     category: "certification",
     image: "/assets/images/certification-5.webp",
     logo: "/assets/images/mica-logo.jpg",
-    title: "Advanced Certificate in Digital Marketing & Communication",
+    title: "Advanced Certificate in AI-Powered Digital Marketing & Communication",
     university: "MICA",
     description:
-      "MICA offers an Advanced Certificate, which empowers careers through an online digital marketing course for ambitious learners, gaining a Digital Marketing Certificate.",
-    duration: "4 Month",
-    eligibility: "Bachelors Degree",
+      "The Advanced Certificate in AI-Powered Digital Marketing & Communication by MICA develops practical skills in AI-driven marketing, SEO, social media, performance advertising, branding, marketing automation and analytics.",
+    duration: "4 Months",
+    eligibility: "Bachelor's degree from a recognized university",
     brochureUrl: "/assets/pdf/mica_digital_marketing_and_communication.pdf",
   },
   {
@@ -301,9 +339,9 @@ const programs = [
     title: "Advanced Certificate in Digital Brand Communication Strategy",
     university: "MICA",
     description:
-      "The program strengthens strategic brand management capabilities through MICA's Advanced Certificate, enterprising brand-building course and communication strategy course expertise.",
-    duration: "7 Month",
-    eligibility: "Bachelors Degree",
+      "The programme strengthens strategic brand management capabilities through MICA's Advanced Certificate, enterprising brand-building programme and communication strategy programme expertise.",
+    duration: "7 Months",
+    eligibility: "Bachelor’s Degree",
     brochureUrl: "/assets/pdf/mica_digital_brand_communication_strategy.pdf",
   },
 
@@ -315,12 +353,12 @@ const programs = [
     category: "executive",
     image: "/assets/images/executive-1.webp",
     logo: "/assets/images/iiitb-logo.jpg",
-    title: "Executive Programme in Generative AI for Leaders",
+    title: "Executive Programme in Generative AI & Agentic AI for Leaders",
     university: "IIIT Bangalore",
     description:
-      "The Generative AI certification is offered in this AI leadership program, enriching professionals with AI for decision-making and empowering AI for business leaders.",
-    duration: "5 Month",
-    eligibility: "Bachelor's or Master’s Degree (Min. 4 years Work Experience)",
+      "The Executive Programme in Generative AI & Agentic AI for Leaders by IIIT Bangalore equips business leaders with skills in AI strategy, enterprise automation, AI governance, implementation and digital transformation.",
+    duration: "5 Months",
+    eligibility: "Bachelor's or Master's degree with at least 50% marks & minimum 4 years of work experience",
     brochureUrl:
       "/assets/pdf/iiitb_Executive_Program_in_Generative_AI_for_Leaders.pdf",
   },
@@ -331,7 +369,7 @@ const programs = [
     title: "Executive Post Graduate Programme in Applied AI and Agentic AI",
     university: "IIIT Bangalore",
     description:
-      "This certification program helps future-ready professionals advance their careers with an agentic AI course and an applied AI course, gaining AI agents certification.",
+      "This certification programme helps future-ready professionals advance their careers with an agentic AI programme and an applied AI programme, gaining AI agents certification.",
     duration: "30 Weeks",
     eligibility: "Bachelor's or Master’s Degree",
     brochureUrl: "/assets/pdf/IIITB_Applied_AI_and_Agentic_AI.pdf",
@@ -343,10 +381,23 @@ const programs = [
     title: "Chief Technology Officer & AI Leadership Programme",
     university: "IIIT Bangalore",
     description:
-      "The Chief Technology Officer program empowers leaders through a technology management course focused on digital transformation leadership.",
-    duration: "6 Month",
+      "The Chief Technology Officer programme empowers leaders through a technology management programme focused on digital transformation leadership.",
+    duration: "6 Months",
     eligibility: "Bachelor's or Master’s Degree (Min. 8 years Work Experience)",
     brochureUrl: "/assets/pdf/IIITB_CTOAI_leadership_program.pdf",
+  },
+  {
+    category: "executive",
+    image: "/iim-udaipur/chief-data-and-AI-officer-programme/img/course-6.webp",
+    logo: "/assets/images/iiitb-logo.jpg",
+    title: "Chief Data & AI Officer Programme",
+    university: "IIIT Bangalore (with IIM Udaipur)",
+    description:
+      "The Chief Data & AI Officer Programme by IIIT Bangalore and IIM Udaipur equips senior professionals with expertise in enterprise data strategy, AI governance, data monetisation, analytics and strategic business leadership.",
+    duration: "6 Months",
+    eligibility: "Bachelor's degree with minimum 8 years of work experience",
+    brochureUrl:
+      "/iim-udaipur/chief-data-and-AI-officer-programme/img/CDAIO_leadership_program.pdf",
   },
 
   /* =========================
@@ -360,7 +411,7 @@ const programs = [
     title: "Master of Business Administration",
     university: "Golden Gate University",
     description:
-      "This elite educational program of Golden Gate University's online MBA advances careers for working professionals. This features fast track global MBA program with online flexibility and leadership focus development.",
+      "This elite educational programme of Golden Gate University's online MBA advances careers for working professionals. This features fast track global MBA programme with online flexibility and leadership focus development.",
     duration: "13 Months",
     eligibility: "Bachelor's Degree",
     brochureUrl: "/assets/pdf/ggu_mba.pdf",
@@ -379,12 +430,24 @@ const programs = [
   },
   {
     category: "master",
+    image: "/assets/images/MBA - Edgewood.webp",
+    logo: "/assets/images/edgewood-logo.jpg",
+    title: "Master of Business Administration",
+    university: "Edgewood University",
+    description:
+      "The MBA programme by Edgewood University develops advanced business management skills in strategic leadership, corporate finance, marketing, business analytics, organizational behavior and data-driven decision-making.",
+    duration: "14 Months",
+    eligibility: "Bachelor's degree with a minimum of 50% marks",
+    brochureUrl: "/assets/pdf/Edgewood_University_MBA_Program_Brochure.pdf",
+  },
+  {
+    category: "master",
     image: "/assets/images/master-3.webp",
     logo: "/assets/images/liverpool-iiitb-logo.png",
     title: "M.Sc. Data Science",
     university: "LJMU + IIIT Bangalore",
     description:
-      "This program transforms the expertise of learners with LJMU and IITB's Masters in data science. Overall, this MSc Data Science online learning offers industry-ready analytics skills.",
+      "This programme transforms the expertise of learners with LJMU and IITB's Master’s in data science. Overall, this MSc Data Science online learning offers industry-ready analytics skills.",
     duration: "18 Months",
     eligibility: "Bachelor’s degree",
     brochureUrl: "/assets/pdf/liverpool_mba.pdf",
@@ -396,23 +459,65 @@ const programs = [
     title: "M.Sc. Machine Learning & AI",
     university: "LJMU + IIIT Bangalore",
     description:
-      "Professionals lead innovation through LJMU and IITB artificial intelligence masters program. This is a blended masters in AI and ML with an advanced skill set and global excellence.",
+      "Professionals lead innovation through LJMU and IITB artificial intelligence master’s programme. This is a blended master’s in AI and ML with an advanced skill set and global excellence.",
     duration: "18 Months",
     eligibility: "Bachelor’s degree",
     brochureUrl: "/assets/pdf/iiitb_msc_ds.pdf",
   },
   {
-    category: "master",
+    category: "diploma",
     image: "/assets/images/master-5.webp",
     logo: "/assets/images/iiitb-logo.jpg",
-    title: "Executive Diploma in Machine Learning & AI",
+    title: "Executive Diploma in Machine Learning & Artificial Intelligence",
     university: "IIIT Bangalore",
     description:
-      "This Master program is in emerging technologies and offers expertise in Machine learning through IIIT Bangalore. This artificial intelligence diploma integrates machine learning certification and deep learning course concepts for leadership roles.",
+      "This Master programme is in emerging technologies and offers expertise in Machine learning through IIIT Bangalore. This artificial intelligence diploma integrates machine learning certification and deep learning programme concepts for leadership roles.",
     duration: "18 Months",
-    eligibility: "Bachelors or Masters Degree",
+    eligibility: "Bachelor’s or Master’s Degree",
     brochureUrl: "/assets/pdf/iiitb_msc_ml_ai.pdf",
   },
+  {
+    category: "diploma",
+    image: "/assets/images/Executive Diploma in Data Science & Artificial Intelligence - IIITB.webp",
+    logo: "/assets/images/iiitb-logo.jpg",
+    title: "Executive Diploma in Data Science & Artificial Intelligence",
+    university: "IIIT Bangalore",
+    description:
+      "The Executive Diploma in Data Science & Artificial Intelligence by IIIT Bangalore equips learners with practical skills in Python, SQL, Machine Learning, Deep Learning, Big Data, Generative AI and Data Analytics.",
+    duration: "12 Months",
+    eligibility: "Bachelor's or master's degree in any discipline with a minimum of 50% marks",
+    brochureUrl: "/assets/pdf/IIITB_EPGC_DS_AI.pdf",
+  },
+
+  /* =========================
+     MASTER PROGRAMS
+  ========================== */
+
+  {
+    category: "dual-degree",
+    image: "/assets/images/docrorate-6.png",
+    logo: "/assets/images/edgewood-logo.jpg",
+    title: "MBA + DBA",
+    university: "Edgewood University",
+    description:
+      "Learners accelerate executive leadership through Edgewood University Online MBA + DBA. This combined degree of online DBA and online MBA curates knowledge of business, finance and management.",
+    duration: "30 Months",
+    eligibility: "Bachelor’s degree",
+    brochureUrl: "/assets/pdf/edgewood_dba_mba.pdf",
+  },
+  {
+    category: "dual-degree",
+    image: "/assets/images/MBA + DBA - GGU.webp",
+    logo: "/assets/images/ggu-logo.jpg",
+    title: "MBA + DBA",
+    university: "Golden Gate University",
+    description:
+      "The MBA + DBA programme by Golden Gate University combines advanced business management with doctoral-level research, developing expertise in strategic leadership, business analytics, innovation and executive decision-making.",
+    duration: "36 Months",
+    eligibility: "Bachelor's degree in any discipline",
+    brochureUrl: "/assets/pdf/GGU_MBA_to_DBA_Pathway_Program_Brochure.pdf",
+  },
+
 ];
 
 /* =========================================================
@@ -474,7 +579,7 @@ export function PremiumPrograms() {
 
         <div className="text-center mb-10">
           <h2 className="text-3xl md:text-[40px] font-extrabold text-[#1d3557] leading-tight mb-3">
-            Top Certification &amp; Online Degree Courses
+            Top Certification &amp; Online Degree Programmes
           </h2>
 
           <p className="text-gray-600 text-sm md:text-base font-semibold">
@@ -484,7 +589,7 @@ export function PremiumPrograms() {
 
         {/* Tabs Buttons Flex container */}
 
-        <div className="flex flex-wrap items-center justify-center gap-3 md:gap-4 mb-12 max-w-4xl mx-auto">
+        <div className="flex flex-wrap lg:flex-nowrap items-center justify-center gap-2 md:gap-2.5 mb-12 max-w-6xl mx-auto">
           {tabs.map((tab) => {
             const isActive = activeTab === tab.id;
 
@@ -493,7 +598,7 @@ export function PremiumPrograms() {
                 key={tab.id}
                 type="button"
                 onClick={() => setActiveTab(tab.id)}
-                className={`px-5 py-2.5 rounded-full font-bold text-xs md:text-sm transition-all duration-300 cursor-pointer border select-none ${isActive
+                className={`px-4 py-2 md:px-4.5 md:py-2.5 rounded-full font-bold text-xs md:text-sm whitespace-nowrap transition-all duration-300 cursor-pointer border select-none ${isActive
                   ? "bg-[#A66E38] text-white border-transparent shadow-[0_4px_12px_rgba(166,110,56,0.3)]"
                   : "bg-white text-gray-700 border-gray-300 hover:bg-gray-50"
                   }`}
@@ -504,16 +609,16 @@ export function PremiumPrograms() {
           })}
         </div>
 
-        {/* Cards Grid */}
+        {/* Cards Flex Grid */}
 
         <div
           key={activeTab}
-          className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto animate-fade-in"
+          className="flex flex-wrap justify-center gap-6 max-w-6xl mx-auto animate-fade-in"
         >
           {filteredPrograms.map((item, index) => (
             <div
               key={`${item.title}-${item.university}-${index}`}
-              className="bg-white rounded-3xl shadow-[0_15px_35px_rgba(0,0,0,0.02)] border border-gray-100 flex flex-col transform transition duration-300 hover:-translate-y-1.5 hover:shadow-xl overflow-hidden animate-fade-in"
+              className="w-full md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] bg-white rounded-3xl shadow-[0_15px_35px_rgba(0,0,0,0.02)] border border-gray-100 flex flex-col transform transition duration-300 hover:-translate-y-1.5 hover:shadow-xl overflow-hidden animate-fade-in"
             >
               {/* Card Image */}
 

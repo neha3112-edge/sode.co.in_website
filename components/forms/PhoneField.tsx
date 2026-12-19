@@ -10,7 +10,7 @@ export default function PhoneField({
   error,
 }: any) {
   return (
-    <div className="w-full max-w-full overflow-hidden">
+    <div className="phone-field-wrap w-full relative">
       <PhoneInput
         country={"in"}
         value={value || ""}
@@ -22,8 +22,9 @@ export default function PhoneField({
           onChange("+" + val);
         }}
 
-        inputClass="!w-full !h-12 !rounded-md !pl-14"
-        buttonClass="!border-none"
+        containerClass="w-full relative"
+        inputClass="w-full h-12 rounded-md pl-14"
+        buttonClass="border-none bg-transparent"
       />
 
       {error && (

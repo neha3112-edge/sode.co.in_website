@@ -30,54 +30,27 @@ const SODE_COURSE_OPTIONS: FormCourseOption[] = [
     value: "DBA",
     label: "DBA",
   },
-  {
-    value: "MBA+DBA",
-    label: "MBA + DBA",
-  },
 
   /* =========================
-     MASTER
-  ========================== */
-
-  {
-    value: "__MASTER__",
-    label: "Master ━━",
-    disabled: true,
-  },
-  {
-    value: "MBA",
-    label: "MBA",
-  },
-  {
-    value: "MSC",
-    label: "M.Sc. Data Science",
-  },
-  {
-    value: "MSC",
-    label: "M.Sc. Machine Learning & AI",
-  },
-  {
-    value: "DIPLOMA",
-    label: "Executive Diploma in Machine Learning & AI",
-  },
-
-  /* =========================
-     CERTIFICATION
+     CERTIFICATIONS
   ========================== */
 
   {
     value: "__CERTIFICATION__",
-    label: "Certification ━━",
+    label: "Certifications ━━",
     disabled: true,
   },
   {
     value: "CERTIFICATE",
-    label: "Professional Certificate Programme in HR Management and Analytics",
+    label: "Certificate Programme in Strategic AI for Business Professionals",
   },
   {
     value: "CERTIFICATE",
-    label:
-      "Professional Certificate Programme in Data Science with Generative AI",
+    label: "HRM & Analytics Professional Certificate",
+  },
+  {
+    value: "CERTIFICATE",
+    label: "Professional Certificate Programme in Data Science and Agentic AI",
   },
   {
     value: "CERTIFICATE",
@@ -102,12 +75,12 @@ const SODE_COURSE_OPTIONS: FormCourseOption[] = [
 
   {
     value: "__EXECUTIVE_PROGRAMS__",
-    label: "Executive Programs ━━",
+    label: "Executive Programmes ━━",
     disabled: true,
   },
   {
     value: "PG PROGRAMS",
-    label: "Executive Programme in Generative AI for Leaders",
+    label: "Executive Programme in Generative AI & Agentic AI for Leaders",
   },
   {
     value: "PG PROGRAMS",
@@ -116,6 +89,64 @@ const SODE_COURSE_OPTIONS: FormCourseOption[] = [
   {
     value: "PG PROGRAMS",
     label: "Chief Technology Officer & AI Leadership Programme",
+  },
+  {
+    value: "PG PROGRAMS",
+    label: "Chief Data & AI Officer Programme",
+  },
+
+  /* =========================
+     MASTERS
+  ========================== */
+
+  {
+    value: "__MASTER__",
+    label: "Masters ━━",
+    disabled: true,
+  },
+  {
+    value: "MBA",
+    label: "MBA",
+  },
+  {
+    value: "MSC",
+    label: "M.Sc. Data Science",
+  },
+  {
+    value: "MSC",
+    label: "M.Sc. Machine Learning & AI",
+  },
+
+  /* =========================
+     DIPLOMA
+  ========================== */
+
+  {
+    value: "__DIPLOMA__",
+    label: "Diploma ━━",
+    disabled: true,
+  },
+  {
+    value: "DIPLOMA",
+    label: "Executive Diploma in Machine Learning & Artificial Intelligence",
+  },
+  {
+    value: "DIPLOMA",
+    label: "Executive Diploma in Data Science & Artificial Intelligence",
+  },
+
+  /* =========================
+     DUAL DEGREE
+  ========================== */
+
+  {
+    value: "__DUAL_DEGREE__",
+    label: "Dual Degree ━━",
+    disabled: true,
+  },
+  {
+    value: "MBA+DBA",
+    label: "MBA + DBA",
   },
 ];
 
@@ -222,7 +253,7 @@ export function Hero() {
               {/* Main Heading */}
 
               <h1 className="text-[22px] font-extrabold leading-tight text-white md:text-4xl lg:text-3xl">
-                Certifications &amp; Online Degree Courses from{" "}
+                Certifications &amp; Online Degree Programmes from{" "}
                 <span className="text-[#f7ebc7]">IITs, IIMs &amp;</span> Leading
                 Global B-Schools
               </h1>
@@ -230,7 +261,7 @@ export function Hero() {
               {/* Subtitle */}
 
               <p className="max-w-md text-sm font-medium text-white/90 md:text-sm">
-                Your Gateway to Strategic Leadership Program Learning from
+                Your Gateway to Strategic Leadership Programme Learning from
                 Leading Institutions.
               </p>
 
@@ -249,21 +280,21 @@ export function Hero() {
                   </span>
 
                   <span className="rounded-md border border-white/30 bg-white/5 px-4 py-2 text-sm font-semibold">
-                    Executive Programs
+                    Executive Programmes
                   </span>
                 </div>
 
                 <div className="flex flex-wrap gap-3">
                   <span className="rounded-md border border-white/30 bg-white/5 px-4 py-2 text-sm font-semibold">
-                    Banking
+                    Masters
                   </span>
 
                   <span className="rounded-md border border-white/30 bg-white/5 px-4 py-2 text-sm font-semibold">
-                    Finance
+                    Diploma
                   </span>
 
                   <span className="rounded-md border border-white/30 bg-white/5 px-4 py-2 text-sm font-semibold">
-                    Leadership
+                    Dual Degree
                   </span>
                 </div>
               </div>
@@ -277,7 +308,7 @@ export function Hero() {
                   onClick={openCounsellingForm}
                   className="cursor-pointer rounded-md bg-linear-to-r from-[#EEC471] via-[#F3CD73] to-[#FADA9A] px-8 py-5 text-base font-bold text-[#102441] shadow-lg transition-all duration-200 hover:scale-[1.02]"
                 >
-                  Book 1:1 Personalised Counselling
+                  Book 1:1 Personalised Counseling
                 </Button>
               </div>
             </div>
@@ -306,7 +337,7 @@ export function Hero() {
                 <Card className="overflow-hidden rounded-2xl border-0 bg-white p-6 text-black shadow-2xl">
                   <FormWrapper
                     title="Apply Now"
-                    subtitle="Select your course and start your application journey"
+                    subtitle="Select your programme and start your application journey"
                     defaultCourse=""
                     courseOptions={SODE_COURSE_OPTIONS}
                     formNameOverride="SODE Mobile Hero Apply Form"
@@ -337,13 +368,13 @@ export function Hero() {
           <div
             role="dialog"
             aria-modal="true"
-            aria-label="Book 1:1 Counselling"
+            aria-label="Book 1:1 Counseling"
             onClick={(event) => event.stopPropagation()}
             className="relative max-h-[92vh] w-full max-w-sm overflow-y-auto rounded-xl bg-white p-6 shadow-2xl animate-[scaleIn_0.2s_ease]"
           >
             <FormWrapper
-              title="Book 1:1 Counselling"
-              subtitle="Select your course and our academic experts will assist you"
+              title="Book 1:1 Counseling"
+              subtitle="Select your programme and our academic experts will assist you"
               onClose={closeCounsellingForm}
               defaultCourse=""
               courseOptions={SODE_COURSE_OPTIONS}
@@ -351,7 +382,7 @@ export function Hero() {
               sourceOverride="SODE"
               utmSourceFallback="Organic"
               utmMediumFallback="SODE_Organic"
-              submitButtonText="Book Counselling"
+              submitButtonText="Book Counseling"
               submitButtonClassName="bg-[#102441] hover:bg-[#0b1a30]"
               redirectUrl="/thank-you"
             />

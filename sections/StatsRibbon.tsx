@@ -18,12 +18,12 @@ export function StatsRibbon() {
     },
     {
       value: "50+",
-      label: "Certification Courses",
+      label: "Certification Programmes",
       icon: "/assets/images/certification-logo.jpg",
     },
     {
       value: "20+",
-      label: "IIT, IIM, Global University",
+      label: "IIT’s, IIM’s, Global Universities",
       icon: "/assets/images/global-university-logo.jpg",
     },
   ];

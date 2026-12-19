@@ -1,12 +1,10 @@
 "use client";
 
-export default function PrivacyContent({
-    onClose,
-}: {
-    onClose: () => void;
+export default function PrivacyContent({}: {
+    onClose?: () => void;
 }) {
     return (
-        <div className="space-y-5 text-left max-h-[70vh] overflow-y-auto pr-1">
+        <div className="space-y-5 text-left">
 
             {/* HEADER */}
             <div className="text-center">
@@ -21,8 +19,8 @@ export default function PrivacyContent({
                 All information on this platform is provided by{" "}
                 <strong>DistanceEducationSchool.com</strong>, under the legal name of{" "}
                 <strong>SODE Counselling Services LLP</strong>. We are an educational
-                counselling platform that helps students find trusted distance and online
-                courses from <strong>UGC-DEB-approved universities</strong>. Our goal is
+                counseling platform that helps students find trusted distance and online
+                courses from <strong>UGC-DEB approved universities</strong>. Our goal is
                 to provide accurate information and personalised support to help you
                 choose the right program.
             </p>
@@ -54,7 +52,7 @@ export default function PrivacyContent({
 
                     <ul className="list-disc pl-5 space-y-1 text-sm text-gray-600">
                         <li>Guide you in choosing the right university or course</li>
-                        <li>Provide counselling support</li>
+                        <li>Provide counseling support</li>
                         <li>Share admission-related updates</li>
                     </ul>
 
@@ -91,7 +89,7 @@ export default function PrivacyContent({
                     </h3>
                     <p className="text-sm text-gray-600 leading-relaxed">
                         We share your details only with trusted university partners, and only
-                        for the purpose of counselling or admission. We do not sell or share
+                        for the purpose of counseling or admission. We do not sell or share
                         data with third-party advertisers.
                     </p>
                 </div>
@@ -121,16 +119,6 @@ export default function PrivacyContent({
                     </p>
                 </div>
 
-            </div>
-
-            {/* CLOSE BUTTON */}
-            <div className="text-right pt-2">
-                <span
-                    onClick={onClose}
-                    className="text-blue-600 text-sm cursor-pointer underline"
-                >
-                    Close
-                </span>
             </div>
 
         </div>

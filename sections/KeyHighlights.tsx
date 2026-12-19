@@ -17,7 +17,7 @@ const highlights = [
     icon: "/assets/images/Specialise Smartly with In-Demand Career Options.webp",
     title: "Specialise with In-Demand Career Options",
     description:
-      "Choose industry-relevant domains aligned with top one year MBA programs online",
+      "Choose industry-relevant domains aligned with top one year MBA programmes online",
   },
   {
     icon: "/assets/images/Learn from Experts Who Bring Real Industry Insights.webp",
@@ -40,7 +40,7 @@ const highlights = [
     icon: "/assets/images/highligh-02-69c2866f323d1.webp",
     title: "Turn knowledge into real-world projects",
     description:
-      " Gain practical exposure through hands-on learning in 1 year MBA programs online",
+      " Gain practical exposure through hands-on learning in 1 year MBA programmes online",
   },
 ];
 
@@ -159,7 +159,7 @@ export function KeyHighlights() {
           >
             {/* FORM */}
             <FormWrapper
-              title="Get Free Counselling"
+              title="Get Free Counseling"
               subtitle="Our experts will guide you step by step"
               onClose={() => setCounsellingOpen(false)}
             />

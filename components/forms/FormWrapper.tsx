@@ -98,18 +98,25 @@ type StoredUtmData = {
 ========================================================= */
 
 const STATE_OPTIONS = [
+  "Andaman and Nicobar Islands",
   "Andhra Pradesh",
   "Arunachal Pradesh",
   "Assam",
   "Bihar",
+  "Chandigarh",
   "Chhattisgarh",
+  "Dadra and Nagar Haveli and Daman and Diu",
+  "Delhi",
   "Goa",
   "Gujarat",
   "Haryana",
   "Himachal Pradesh",
+  "Jammu and Kashmir",
   "Jharkhand",
   "Karnataka",
   "Kerala",
+  "Ladakh",
+  "Lakshadweep",
   "Madhya Pradesh",
   "Maharashtra",
   "Manipur",
@@ -117,6 +124,7 @@ const STATE_OPTIONS = [
   "Mizoram",
   "Nagaland",
   "Odisha",
+  "Puducherry",
   "Punjab",
   "Rajasthan",
   "Sikkim",
@@ -126,14 +134,6 @@ const STATE_OPTIONS = [
   "Uttar Pradesh",
   "Uttarakhand",
   "West Bengal",
-  "Andaman and Nicobar Islands",
-  "Chandigarh",
-  "Dadra and Nagar Haveli and Daman and Diu",
-  "Delhi",
-  "Jammu and Kashmir",
-  "Ladakh",
-  "Lakshadweep",
-  "Puducherry",
 ];
 
 /* =========================================================
@@ -154,60 +154,29 @@ const DEFAULT_COURSE_OPTIONS: FormCourseOption[] = [
     label: "DBA",
     brochureUrl: "/assets/pdf/dba_overall.pdf",
   },
-  {
-    value: "MBA+DBA",
-    label: "MBA + DBA",
-    brochureUrl: "/assets/pdf/edgewood_dba_mba.pdf",
-  },
 
   /* =========================
-     MASTER
-  ========================== */
-
-  {
-    value: "__MASTER__",
-    label: "Master ━━",
-    disabled: true,
-  },
-  {
-    value: "MBA",
-    label: "MBA",
-    brochureUrl: "/assets/pdf/mba_overall.pdf",
-  },
-  {
-    value: "MSC",
-    label: "M.Sc. Data Science",
-    brochureUrl: "/assets/pdf/iiitb_msc_ds.pdf",
-  },
-  {
-    value: "MSC",
-    label: "M.Sc. Machine Learning & AI",
-    brochureUrl: "/assets/pdf/iiitb_msc_ml_ai.pdf",
-  },
-  {
-    value: "DIPLOMA",
-    label: "Executive Diploma in Machine Learning & AI",
-    brochureUrl: "/assets/pdf/iiitb_msc_ml_ai.pdf",
-  },
-
-  /* =========================
-     CERTIFICATION
+     CERTIFICATIONS
   ========================== */
 
   {
     value: "__CERTIFICATION__",
-    label: "Certification ━━",
+    label: "Certifications ━━",
     disabled: true,
   },
   {
     value: "CERTIFICATE",
-    label: "Professional Certificate Programme in HR Management and Analytics",
+    label: "Certificate Programme in Strategic AI for Business Professionals",
+    brochureUrl: "/iimk/ai-strategic-course/assets/brochures/main_brochure.pdf",
+  },
+  {
+    value: "CERTIFICATE",
+    label: "HRM & Analytics Professional Certificate",
     brochureUrl: "/assets/pdf/iim_main_brochure.pdf",
   },
   {
     value: "CERTIFICATE",
-    label:
-      "Professional Certificate Programme in Data Science with Generative AI",
+    label: "Professional Certificate Programme in Data Science and Agentic AI",
     brochureUrl: "/assets/pdf/IIITB_PCP_in_DS_with_GI.pdf",
   },
   {
@@ -237,12 +206,12 @@ const DEFAULT_COURSE_OPTIONS: FormCourseOption[] = [
 
   {
     value: "__EXECUTIVE_PROGRAMS__",
-    label: "Executive Programs ━━",
+    label: "Executive Programmes ━━",
     disabled: true,
   },
   {
     value: "PG PROGRAMS",
-    label: "Executive Programme in Generative AI for Leaders",
+    label: "Executive Programme in Generative AI & Agentic AI for Leaders",
     brochureUrl: "/assets/pdf/iiitb_Executive_Program_in_Generative_AI_for_Leaders.pdf",
   },
   {
@@ -254,6 +223,72 @@ const DEFAULT_COURSE_OPTIONS: FormCourseOption[] = [
     value: "PG PROGRAMS",
     label: "Chief Technology Officer & AI Leadership Programme",
     brochureUrl: "/assets/pdf/IIITB_CTOAI_leadership_program.pdf",
+  },
+  {
+    value: "PG PROGRAMS",
+    label: "Chief Data & AI Officer Programme",
+    brochureUrl:
+      "/iim-udaipur/chief-data-and-AI-officer-programme/img/CDAIO_leadership_program.pdf",
+  },
+
+  /* =========================
+     MASTERS
+  ========================== */
+
+  {
+    value: "__MASTER__",
+    label: "Masters ━━",
+    disabled: true,
+  },
+  {
+    value: "MBA",
+    label: "MBA",
+    brochureUrl: "/assets/pdf/mba_overall.pdf",
+  },
+  {
+    value: "MSC",
+    label: "M.Sc. Data Science",
+    brochureUrl: "/assets/pdf/iiitb_msc_ds.pdf",
+  },
+  {
+    value: "MSC",
+    label: "M.Sc. Machine Learning & AI",
+    brochureUrl: "/assets/pdf/iiitb_msc_ml_ai.pdf",
+  },
+
+  /* =========================
+     DIPLOMA
+  ========================== */
+
+  {
+    value: "__DIPLOMA__",
+    label: "Diploma ━━",
+    disabled: true,
+  },
+  {
+    value: "DIPLOMA",
+    label: "Executive Diploma in Machine Learning & Artificial Intelligence",
+    brochureUrl: "/assets/pdf/iiitb_msc_ml_ai.pdf",
+  },
+  {
+    value: "DIPLOMA",
+    label: "Executive Diploma in Data Science & Artificial Intelligence",
+    brochureUrl: "/assets/pdf/IIITB_EPGC_DS_AI.pdf",
+  },
+
+  /* =========================
+     DUAL DEGREE
+  ========================== */
+
+  {
+    value: "__DUAL_DEGREE__",
+    label: "Dual Degree ━━",
+    disabled: true,
+  },
+  {
+    value: "MBA+DBA",
+    label: "MBA + DBA",
+    brochureUrl: "/assets/pdf/edgewood_dba_mba.pdf",
   },
 ];
 /* =========================================================
@@ -626,7 +661,7 @@ export default function FormWrapper({
     }
 
     if (!finalCourse) {
-      setFormError("Course is required");
+      setFormError("Programme is required");
 
       return;
     }
@@ -636,7 +671,7 @@ export default function FormWrapper({
      * submit hone se prevent karta hai.
      */
     if (finalCourse.startsWith("__")) {
-      setFormError("Please select a valid course");
+      setFormError("Please select a valid programme");
 
       return;
     }
@@ -841,7 +876,7 @@ export default function FormWrapper({
 
         {!hideCourseField && (
           <SelectField
-            placeholder="Select Course"
+            placeholder="Select Programme"
             options={finalCourseOptions}
             value={course}
             onChange={(value: string, label?: string) => {
@@ -868,7 +903,7 @@ export default function FormWrapper({
 
         {hideCourseField && defaultCourse && (
           <div className="rounded-lg border border-gray-200 bg-gray-50 px-3 py-3 text-sm text-gray-700">
-            Selected Course:{" "}
+            Selected Programme:{" "}
             <span className="font-semibold">{defaultCourse}</span>
           </div>
         )}

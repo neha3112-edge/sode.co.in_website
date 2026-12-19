@@ -10,7 +10,7 @@ export function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   const navItems = [
-    { label: "Executive Programs", href: "#courses" },
+    { label: "Executive Programmes", href: "#courses" },
     { label: "Universities", href: "#universities" },
     { label: "About SODE", href: "#about" },
     { label: "Alumni Voices", href: "#reviews" },
@@ -35,7 +35,7 @@ export function Header() {
         {/* ✅ Desktop Navigation */}
         <nav className="hidden lg:flex items-center text-[13px] text-black gap-1">
           {navItems.map((item, index) => {
-            const isExecutive = item.label === "Executive Programs";
+            const isExecutive = item.label === "Executive Programmes";
             return (
               <div key={item.label} className="flex items-center">
                 {isExecutive ? (

@@ -87,7 +87,7 @@ export function TargetAudience() {
         <Container>
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold uppercase tracking-wide">
-              WHO IS THIS PROGRAM FOR?
+              WHO IS THIS PROGRAMME FOR?
             </h2>
           </div>
 
@@ -157,7 +157,7 @@ export function TargetAudience() {
           >
             <FormWrapper
               title="Get Scholarship Coupon Code"
-              subtitle="Unlock exclusive discounts for your program"
+              subtitle="Unlock exclusive discounts for your programme"
               onClose={() => setCounsellingOpen(false)}
             />
           </div>

@@ -24,16 +24,16 @@ export function About() {
             </p>
             <p className="text-gray-800 mb-4 leading-relaxed px-4 text-center text-sm md:text-base">
               <span className="block mb-2">
-                This program 1 year online MBA has been designed for learners and professionals who want to accelerate their careers despite their prior commitments. This highly flexible one year online MBA course allows them to gain knowledge in advanced business studies, enhances leadership skills and offers global exposure.
+                This programme 1 year online MBA has been designed for learners and professionals who want to accelerate their careers despite their prior commitments. This highly flexible one year online MBA programme allows them to gain knowledge in advanced business studies, enhances leadership skills and offers global exposure.
               </span>
 
               <span className="block mb-2">
-                This course differs from the traditional program pattern. The online MBA degree in one year course extends an opportunity for individuals to balance both their studies and work while achieving their career ambitions.
+                This programme differs from the traditional programme pattern. The online MBA degree in one year programme extends an opportunity for individuals to balance both their studies and work while achieving their career ambitions.
 
               </span>
 
               <span className="block mb-2">
-                The 1 year MBA program online benefits students with a curriculum that makes them industry-ready and offers practical learning. It prepares students for real-world challenges. It transforms careers and growth, supporting the leadership roles. Overall, this one year online MBA offers convenient learning, which is credible and leads to career advancement.
+                The 1 year MBA programme online benefits students with a curriculum that makes them industry-ready and offers practical learning. It prepares students for real-world challenges. It transforms careers and growth, supporting the leadership roles. Overall, this one year online MBA offers convenient learning, which is credible and leads to career advancement.
               </span>
             </p>
 
@@ -64,7 +64,7 @@ export function About() {
             </div>
 
             <Button onClick={onClick} variant="secondary" className="w-full max-w-xs shadow-1xl mb-4  shadow-yellow-500/20 rounded-full font-bold cursor-pointer">
-              Get 100% Free 1:1 Counselling
+              Get 100% Free 1:1 Counseling
             </Button>
           </div>
         </Container>
@@ -80,7 +80,7 @@ export function About() {
             className="bg-white w-full max-w-md rounded-xl shadow-2xl relative p-6 animate-[scaleIn_0.2s_ease]"
           >
             <FormWrapper
-              title="Get Free Counselling"
+              title="Get Free Counseling"
               subtitle="Our experts will guide you step by step"
               onClose={() => setCounsellingOpen(false)}
             />

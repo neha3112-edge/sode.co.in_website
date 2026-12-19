@@ -11,18 +11,18 @@ import { Button } from "@/components/ui/Button";
 const specialisations = [
   {
     title: "AI for Business",
-    desc: " This program offers a better understanding of how artificial intelligence drives business decisions, automation, and innovation. This specialization in a 1 year online MBA enhances the leverage of  AI tools so that one can be efficient and grow strategically.",
+    desc: " This programme offers a better understanding of how artificial intelligence drives business decisions, automation, and innovation. This specialization in a 1 year online MBA enhances the leverage of  AI tools so that one can be efficient and grow strategically.",
     img: "/assets/images/AI for Business.webp",
     duration: "12",
   },
   {
     title: "Digital Finance",
-    desc: " The course makes one explore digital payments, blockchain, and fintech innovations.It helps them in shaping modern finance. This specialization equips learners with skills to navigate the evolving world of financial technologies and the digital landscape.",
+    desc: " The programme makes one explore digital payments, blockchain, and fintech innovations.It helps them in shaping modern finance. This specialization equips learners with skills to navigate the evolving world of financial technologies and the digital landscape.",
     img: "/assets/images/Digital Finance.webp",
   },
   {
     title: "Strategy & Leadership",
-    desc: "This program develops critical thinking abilities, which help learners enhance their leadership and decision-making skills for senior roles. This specialization within an online MBA degree in one year prepares you to be a strategy driven leaders and achieve long-term business success.",
+    desc: "This programme develops critical thinking abilities, which help learners enhance their leadership and decision-making skills for senior roles. This specialization within an online MBA degree in one year prepares you to be a strategy driven leaders and achieve long-term business success.",
     img: "/assets/images/Strategy.webp",
   },
   {
@@ -32,17 +32,17 @@ const specialisations = [
   },
   {
     title: "Marketing Management",
-    desc: "This program assists in strengthening the tactics of master branding and digital marketing. It helps learners to learn the consumer behaviour strategies. This 1 year MBA programs online, this specialization helps individuals drive growth, create impactful campaigns in competitive industries.",
+    desc: "This programme assists in strengthening the tactics of master branding and digital marketing. It helps learners to learn the consumer behaviour strategies. This 1 year MBA programmes online, this specialization helps individuals drive growth, create impactful campaigns in competitive industries.",
     img: "/assets/images/Marketing Management.webp",
   },
   {
     title: "Human Resource Management",
-    desc: " This online MBA degree in one year specialization develops skills in the aspects of talent acquisition, employee engagement, and organisational behaviour. This program prepares learners to manage the dynamics of a workplace and relate HR strategies to business goals.",
+    desc: " This online MBA degree in one year specialization develops skills in the aspects of talent acquisition, employee engagement, and organisational behaviour. This programme prepares learners to manage the dynamics of a workplace and relate HR strategies to business goals.",
     img: "/assets/images/Human Resource Management.webp",
   },
   {
     title: "Operations Management",
-    desc: "This operation specialization in  one year MBA programs online program focuses on optimising business operations, which strengthens the productivity and profitability. Students learn to improve their efficiency by streamlining processes and managing supply chains effectively.",
+    desc: "This operation specialization in  one year MBA programmes online programme focuses on optimising business operations, which strengthens the productivity and profitability. Students learn to improve their efficiency by streamlining processes and managing supply chains effectively.",
     img: "/assets/images/Operations Management.webp",
   },
 
@@ -60,17 +60,17 @@ const specialisations = [
   },
   {
     title: "Data Analytics",
-    desc: "This 12 months MBA online specialization teaches students to interpret complex data. It enables them to drive business decisions using analytical tools. Overall, the program strengthens the working professionals and learners to turn data into insights that are exemplary across industries.",
+    desc: "This 12 months MBA online specialization teaches students to interpret complex data. It enables them to drive business decisions using analytical tools. Overall, the programme strengthens the working professionals and learners to turn data into insights that are exemplary across industries.",
     img: "/assets/images/Data Analytics.webp",
   },
   {
     title: "Business Analytics",
-    desc: "This 1 year program MBA, specialization in business analytics, focuses on data-driven decision-making. It teaches learners tactics of predictive modelling and business intelligence. Overall, this program bridges the gap between data analysis and strategic business outcomes.",
+    desc: "This 1 year programme MBA, specialization in business analytics, focuses on data-driven decision-making. It teaches learners tactics of predictive modelling and business intelligence. Overall, this programme bridges the gap between data analysis and strategic business outcomes.",
     img: "/assets/images/Business Analytics.webp",
   },
   {
     title: "International Business",
-    desc: "This specialization in MBA explores global markets, teaches cross-cultural management, and offers strategies needed for international marketing. Overall, this domain in 1 year MBA programs prepares learners for careers in the global business world of multinational corporations. ",
+    desc: "This specialization in MBA explores global markets, teaches cross-cultural management, and offers strategies needed for international marketing. Overall, this domain in 1 year MBA programmes prepares learners for careers in the global business world of multinational corporations. ",
     img: "/assets/images/International Business.webp",
   },
   {
@@ -80,12 +80,12 @@ const specialisations = [
   },
   {
     title: "Hospitality Management",
-    desc: "This domain equips professionals with the knowledge of hotel operations, customer service, and management in tourism departments. This hospitality management specialization in one year MBA programs online prepares them for leadership roles in the hospitality and service industry.",
+    desc: "This domain equips professionals with the knowledge of hotel operations, customer service, and management in tourism departments. This hospitality management specialization in one year MBA programmes online prepares them for leadership roles in the hospitality and service industry.",
     img: "/assets/images/Hospitality Management.webp",
   },
   {
     title: "International Finance",
-    desc: "This domain equips students to gain insights into global financial markets, forex management, and international investments. This online MBA 1 year course promotes high-level finance roles among professionals across borders.",
+    desc: "This domain equips students to gain insights into global financial markets, forex management, and international investments. This online MBA 1 year programme promotes high-level finance roles among professionals across borders.",
     img: "/assets/images/International Finance.webp",
   },
   {
@@ -95,12 +95,12 @@ const specialisations = [
   },
   {
     title: "Logistics and Supply Chain Management",
-    desc: "The Logistics and Supply Chain Management MBA program provides in-depth knowledge in logistics, procurement, and distribution networks. Overall, this domain in an MBA one year course equips learners to manage global supply chains. It ensures smooth business operations in sectors.",
+    desc: "The Logistics and Supply Chain Management MBA programme provides in-depth knowledge in logistics, procurement, and distribution networks. Overall, this domain in an MBA one year programme equips learners to manage global supply chains. It ensures smooth business operations in sectors.",
     img: "/assets/images/Logistics and Supply Chain Management.webp",
   },
   {
     title: "Fintech Management",
-    desc: "This program explores digital finance and blockchain. Students get in-depth knowledge of financial technologies, which is required for the present-day transforming industry. Overall, 1 year executive MBA specialization enhances the opportunity  for innovative roles in fintech startups.",
+    desc: "This programme explores digital finance and blockchain. Students get in-depth knowledge of financial technologies, which is required for the present-day transforming industry. Overall, 1 year executive MBA specialization enhances the opportunity  for innovative roles in fintech startups.",
     img: "/assets/images/Fintech Management.webp",
   },
   {

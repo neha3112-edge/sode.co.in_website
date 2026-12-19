@@ -10,25 +10,25 @@ const steps = [
   {
     num: "01",
     title: "SUBMIT QUERY FORM",
-    desc: "Begin the journey by submitting your details. Then individuals can explore the right one year MBA programs suited to their career goals.",
+    desc: "Begin the journey by submitting your details. Then individuals can explore the right one year MBA programmes suited to their career goals.",
     img: "/assets/images/step-01-69c77e77ed4fd.webp",
   },
   {
     num: "02",
     title: "GET FREE COUNSELING",
-    desc: " Connect with experts to understand the 1 year MBA programs and choose the right specialization of MBA degree in one year based on your profile.",
+    desc: " Connect with experts to understand the 1 year MBA programmes and choose the right specialization of MBA degree in one year based on your profile.",
     img: "/assets/images/step-02-69c77e785e629.webp",
   },
   {
     num: "03",
     title: "CHOOSE UNIVERSITY",
-    desc: " Select from the top 1 year MBA schools offering flexible and industry-relevant MBA one year course options tailored to your specialization and interest.",
+    desc: " Select from the top 1 year MBA schools offering flexible and industry-relevant MBA one year programme options tailored to your specialization and interest.",
     img: "/assets/images/step-03-69c77e77ecd47.webp",
   },
   {
     num: "04",
     title: "FEES PAYMENT",
-    desc: " Secure your seat in a 1 year program MBA by completing the fee process. Get access to a flexible and career-focused learning experience.",
+    desc: " Secure your seat in a 1 year programme MBA by completing the fee process. Get access to a flexible and career-focused learning experience.",
     img: "/assets/images/step-04-69c77e7798970.webp",
   },
   {

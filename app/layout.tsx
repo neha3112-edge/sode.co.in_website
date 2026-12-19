@@ -15,10 +15,10 @@ const SITE_NAME = "SODE";
 const SITE_URL = "https://sode.co.in";
 
 const SITE_TITLE =
-  "SODE | Certifications & Online Degree Courses from IITs, IIMs | DBA & MBA";
+  "SODE | Certifications & Online Degree Programmes from IITs, IIMs | DBA & MBA";
 
 const SITE_DESCRIPTION =
-  "Certifications & Online Degree Courses from top IITs, IIMs & global universities via SODE. Enroll in our MBA, DBA & executive leadership programs.";
+  "Certifications & Online Degree Programmes from top IITs, IIMs & global universities via SODE. Enroll in our MBA, DBA & executive leadership programmes.";
 
 const OG_IMAGE = `${SITE_URL}/assets/images/sode-homepage-og-card-image.png`;
 
@@ -120,7 +120,7 @@ export const metadata: Metadata = {
     type: "website",
     siteName: SITE_NAME,
     title:
-      "Certifications & Online Degree Courses from IITs, IIMs | DBA MBA – SODE",
+      "Certifications & Online Degree Programmes from IITs, IIMs | DBA MBA – SODE",
     description: SITE_DESCRIPTION,
     url: `${SITE_URL}/`,
 
@@ -131,7 +131,7 @@ export const metadata: Metadata = {
         url: OG_IMAGE,
         width: 1200,
         height: 630,
-        alt: "SODE Certifications and Online Degree Courses",
+        alt: "SODE Certifications and Online Degree Programmes",
       },
     ],
   },
@@ -139,7 +139,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title: "SODE: Certifications & Online Degree Courses from IITs, IIMs",
+    title: "SODE: Certifications & Online Degree Programmes from IITs, IIMs",
 
     description:
       "Learn from Global & India's Most Prestigious Institutions. This institution offers flexible and accessible executive leadership education for working professionals.",
@@ -260,12 +260,12 @@ const faqSchema = {
     {
       "@type": "Question",
 
-      name: "Are the degrees and certificates from these programs globally recognised?",
+      name: "Are the degrees and certificates from these programmes globally recognised?",
 
       acceptedAnswer: {
         "@type": "Answer",
 
-        text: "Yes. All programs of Top International Global Universities that are offered through SODE are from accredited institutions such as WES-recognised, AACSB-accredited, or approved by British/Swiss/US agencies, ensuring global validity.",
+        text: "Yes. All partner universities listed on SODE are accredited by recognised international or national bodies—such as AACSB, ACBSP, and relevant British, Swiss, and US higher-education agencies—ensuring global credibility for your credentials.",
       },
     },
 
@@ -277,55 +277,55 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
 
-        text: "Professionals are required to have a structured document set of 10th and 12th marksheets, Bachelors degree certificate/marksheets, and Master's degree certificate/marksheets. Also, they need to have valid identity proofs, such as an Aadhaar Card and a PAN Card, for verification purposes. Candidates applying for programmes with work experience criteria must also provide an experience letter. A recent passport-size photograph is required to complete the application and enrollment process.",
+        text: "Applicants generally need academic transcripts and certificates for Class 10, Class 12, Bachelor’s degree, and Master’s degree (if applicable), along with a valid government-issued photo ID (such as an Aadhaar Card or Passport) and a recent passport-size photograph. Programmes with work-experience prerequisites also require experience letters or a current employment certificate.",
       },
     },
 
     {
       "@type": "Question",
 
-      name: "Is there an entrance exam required to enrol in any executive educational programs?",
+      name: "Is there an entrance exam required to enroll in executive education programmes?",
 
       acceptedAnswer: {
         "@type": "Answer",
 
-        text: "No, there is no entrance exam required for executive educational programs. Applicants can enrol easily having bachelors and masters degree, and some programs require prior work experience.",
+        text: "Most executive and certification programmes do not require a standardized entrance exam. Admissions are primarily based on academic qualifications (a Bachelor’s or Master’s degree), relevant work experience, and profile review.",
       },
     },
 
     {
       "@type": "Question",
 
-      name: "Are there any scholarships available for programs listed on SODE?",
+      name: "Are there any scholarships or financing options available for programmes listed on SODE?",
 
       acceptedAnswer: {
         "@type": "Answer",
 
-        text: "Yes, SODE offers flexible financing options where aspirants can enrol with NO cost EMI. As per the course duration, they can easily balance and divide it per month.",
+        text: "While merit-based fee waivers vary by university and cohort, SODE offers flexible financing options—including No-Cost EMI—allowing learners to split their tuition into manageable monthly installments across the programme duration.",
       },
     },
 
     {
       "@type": "Question",
 
-      name: "Are these degrees valid in India and internationally?",
+      name: "Are these degrees and certifications valid in India and internationally?",
 
       acceptedAnswer: {
         "@type": "Answer",
 
-        text: "Yes. All university partners listed on SODE include international universities like Golden Gate University, which is WES & AACSB accredited, Rushford Business School is QS 5-star rated, and Edgewood, which holds ACBSP accreditation, making them globally excellent. Indian institutions like IIMs and IITs are government-recognised under UGC norms.",
+        text: "Yes. International partner institutions such as Golden Gate University (AACSB-accredited), Rushford Business School (QS 5-Star rated), and Edgewood University (ACBSP-accredited) hold recognised global accreditations. In India, premier partner institutions like IITs and IIMs are autonomous Institutes of National Importance recognised by the Government of India.",
       },
     },
 
     {
       "@type": "Question",
 
-      name: "What is the minimum work experience required to enrol in Executive Management Programs & Certification Courses?",
+      name: "What is the minimum work experience required to enroll in Executive Management & Certification programmes?",
 
       acceptedAnswer: {
         "@type": "Answer",
 
-        text: "SODE offers a diverse portfolio of executive management programmes and certifications designed to equip professionals with technological skills powered by Data science, AI, and ML needed for upskilling. Most Executive Management Programs and Certification Courses require candidates to have a minimum of 3 years of professional work experience, although eligibility criteria may vary depending on the programme and partnering university.",
+        text: "SODE offers a diverse portfolio spanning Management, Leadership, Data Science, AI, HR, and Digital Marketing. While early-career certifications are open to fresh graduates, most Executive Management and Leadership programmes require 3 to 8+ years of professional work experience, depending on the programme and partner institution.",
       },
     },
   ],

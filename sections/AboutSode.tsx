@@ -28,54 +28,27 @@ const SODE_COURSE_OPTIONS: FormCourseOption[] = [
     value: "DBA",
     label: "DBA",
   },
-  {
-    value: "MBA+DBA",
-    label: "MBA + DBA",
-  },
 
   /* =========================
-     MASTER
-  ========================== */
-
-  {
-    value: "__MASTER__",
-    label: "Master ━━",
-    disabled: true,
-  },
-  {
-    value: "MBA",
-    label: "MBA",
-  },
-  {
-    value: "MSC",
-    label: "M.Sc. Data Science",
-  },
-  {
-    value: "MSC",
-    label: "M.Sc. Machine Learning & AI",
-  },
-  {
-    value: "DIPLOMA",
-    label: "Executive Diploma in Machine Learning & AI",
-  },
-
-  /* =========================
-     CERTIFICATION
+     CERTIFICATIONS
   ========================== */
 
   {
     value: "__CERTIFICATION__",
-    label: "Certification ━━",
+    label: "Certifications ━━",
     disabled: true,
   },
   {
     value: "CERTIFICATE",
-    label: "Professional Certificate Programme in HR Management and Analytics",
+    label: "Certificate Programme in Strategic AI for Business Professionals",
   },
   {
     value: "CERTIFICATE",
-    label:
-      "Professional Certificate Programme in Data Science with Generative AI",
+    label: "HRM & Analytics Professional Certificate",
+  },
+  {
+    value: "CERTIFICATE",
+    label: "Professional Certificate Programme in Data Science and Agentic AI",
   },
   {
     value: "CERTIFICATE",
@@ -100,12 +73,12 @@ const SODE_COURSE_OPTIONS: FormCourseOption[] = [
 
   {
     value: "__EXECUTIVE_PROGRAMS__",
-    label: "Executive Programs ━━",
+    label: "Executive Programmes ━━",
     disabled: true,
   },
   {
     value: "PG PROGRAMS",
-    label: "Executive Programme in Generative AI for Leaders",
+    label: "Executive Programme in Generative AI & Agentic AI for Leaders",
   },
   {
     value: "PG PROGRAMS",
@@ -114,6 +87,64 @@ const SODE_COURSE_OPTIONS: FormCourseOption[] = [
   {
     value: "PG PROGRAMS",
     label: "Chief Technology Officer & AI Leadership Programme",
+  },
+  {
+    value: "PG PROGRAMS",
+    label: "Chief Data & AI Officer Programme",
+  },
+
+  /* =========================
+     MASTERS
+  ========================== */
+
+  {
+    value: "__MASTER__",
+    label: "Masters ━━",
+    disabled: true,
+  },
+  {
+    value: "MBA",
+    label: "MBA",
+  },
+  {
+    value: "MSC",
+    label: "M.Sc. Data Science",
+  },
+  {
+    value: "MSC",
+    label: "M.Sc. Machine Learning & AI",
+  },
+
+  /* =========================
+     DIPLOMA
+  ========================== */
+
+  {
+    value: "__DIPLOMA__",
+    label: "Diploma ━━",
+    disabled: true,
+  },
+  {
+    value: "DIPLOMA",
+    label: "Executive Diploma in Machine Learning & Artificial Intelligence",
+  },
+  {
+    value: "DIPLOMA",
+    label: "Executive Diploma in Data Science & Artificial Intelligence",
+  },
+
+  /* =========================
+     DUAL DEGREE
+  ========================== */
+
+  {
+    value: "__DUAL_DEGREE__",
+    label: "Dual Degree ━━",
+    disabled: true,
+  },
+  {
+    value: "MBA+DBA",
+    label: "MBA + DBA",
   },
 ];
 
@@ -186,7 +217,7 @@ export function AboutSode() {
       css: "md:w-[90%]",
     },
     {
-      title: "AI-Driven Course Comparison Features",
+      title: "AI-Driven Programme Comparison Features",
       desc: "Find your Perfect Programme Match with AI recommendation.",
       icon: getAssetPath("/assets/images/icon-3.png"),
       css: "w-full",
@@ -237,7 +268,7 @@ export function AboutSode() {
                 with higher education. We make higher education easier without
                 compromising on the quality. We help students and working
                 professionals find the right online and distance degree
-                programs. We simplify every step with expert guidance and
+                programmes. We simplify every step with expert guidance and
                 personalised support.
               </p>
 
@@ -249,14 +280,14 @@ export function AboutSode() {
                 responsibilities. We offer powerful tools to make their journey
                 smoother, which include University Comparison, Eligibility
                 Checks, Smart University Recommendations, and Free Video
-                Counselling Sessions.
+                Counseling Sessions.
               </p>
 
               <p>
                 Our Vision is to make education accessible, flexible, and
                 empowering for every learner, no matter where they live, what
                 they do, or when they choose to learn. We don&apos;t just list
-                courses. We guide, counsel, simplify, and above all, we listen.
+                programmes. We guide, counsel, simplify, and above all, we listen.
                 Education is personal, and we believe the path to it should feel
                 personal, too.
               </p>
@@ -364,7 +395,7 @@ export function AboutSode() {
                 onClick={onClick}
                 className="bg-linear-to-r from-[#EEC471] via-[#F3CD73] to-[#FADA9A] text-[#102441] rounded-md px-8 py-5 text-base font-bold shadow-lg transition-all transform hover:scale-[1.02] cursor-pointer duration-200"
               >
-                Book 1:1 Personalised Counselling
+                Book 1:1 Personalised Counseling
               </Button>
             </div>
           </div>
@@ -384,13 +415,13 @@ export function AboutSode() {
           <div
             role="dialog"
             aria-modal="true"
-            aria-label="Book 1:1 Personalised Counselling"
+            aria-label="Book 1:1 Personalised Counseling"
             onClick={(event) => event.stopPropagation()}
             className="bg-white w-full max-w-sm rounded-xl shadow-2xl relative p-6 animate-[scaleIn_0.2s_ease]"
           >
             <FormWrapper
-              title="Book 1:1 Counselling"
-              subtitle="Select your course and our academic experts will assist you"
+              title="Book 1:1 Counseling"
+              subtitle="Select your programme and our academic experts will assist you"
               onClose={closeCounsellingForm}
               defaultCourse=""
               courseOptions={SODE_COURSE_OPTIONS}
@@ -398,7 +429,7 @@ export function AboutSode() {
               sourceOverride="SODE"
               utmSourceFallback="Organic"
               utmMediumFallback="SODE_Organic"
-              submitButtonText="Book Counselling"
+              submitButtonText="Book Counseling"
               submitButtonClassName="bg-[#102441] hover:bg-[#0b1a30]"
               redirectUrl="/thank-you"
             />

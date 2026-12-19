@@ -15,21 +15,21 @@ const testimonials = [
     role: "Chief Business Officer at Adhvx Industries",
     program: "Online DBA from ESGCI Paris",
     content:
-      "I have enrolled in DBA from ESGCI Paris. It has provided me with a strategic perspective on leadership and business transformation. The research-driven approach of the program has strengthened my ability to make data-backed decisions while I continue to balance my executive responsibilities and organisational growth.",
+      "I have enrolled in DBA from ESGCI Paris. It has provided me with a strategic perspective on leadership and business transformation. The research-driven approach of the programme has strengthened my ability to make data-backed decisions while I continue to balance my executive responsibilities and organisational growth.",
   },
   {
     name: "Sanketh Kommera",
     role: "Training Coordinator – SAP at GSY Technologies",
     program:
-      "Professional Certificate Programme in HR Management & Analytics | IIM Kozhikode",
+      "HRM & Analytics Professional Certificate | IIM Kozhikode",
     content:
-      "The IIM Kozhikode HR Analytics programme helped me bridge the gap between technology and people management. This course offered me practical insights into workforce analytics and modern HR practices.Also it has enhanced my effectiveness in training and talent development initiatives.",
+      "The IIM Kozhikode HR Analytics programme helped me bridge the gap between technology and people management. This programme offered me practical insights into workforce analytics and modern HR practices.Also it has enhanced my effectiveness in training and talent development initiatives.",
   },
   {
     name: "Shreshta Kuryalkar",
     role: "Associate, Buying Operations at Saks Global",
     program:
-      "Professional Certificate Programme in HR Management & Analytics | IIM Kozhikode",
+      "HRM & Analytics Professional Certificate | IIM Kozhikode",
     content:
       "This HR Analytics programme broadened my understanding of people strategy and analytics. It gave me valuable perspectives going beyond operational responsibilities.I got an opportunity to learn from experienced faculty and peers, which all made the journey enriching and immediately applicable in my professional role.",
   },
@@ -37,7 +37,7 @@ const testimonials = [
     name: "Ashwini Madhusudhan",
     role: "Digital Operations Executive at Business Standard Newspaper",
     program:
-      "Professional Certificate Programme in HR Management & Analytics | IIM Kozhikode",
+      "HRM & Analytics Professional Certificate | IIM Kozhikode",
     content:
       "IIM Kozhikode's HR Analytics programme was a game-changer for me.It offered a perfect blend of business understanding and analytical thinking. I worked for so many years, and had Professional experience, yet the curriculum helped me develop a stronger theoretical knowledge for data-driven decision-making in modern organisations needed for upskilling.",
   },
@@ -94,7 +94,7 @@ export function Testimonials() {
             Voices of Success
           </h2>
           <p className="text-slate-500 font-semibold text-sm md:text-base mt-2 md:mt-3">
-            Leaders who didn&apos;t wait for permission.
+            From Aspirations to Achievements
           </p>
         </div>
 
@@ -189,9 +189,8 @@ export function Testimonials() {
           {Array.from({ length: count }).map((_, index) => (
             <button
               key={index}
-              className={`w-2.5 h-2.5 rounded-full transition-all duration-300 cursor-pointer ${
-                index === current ? "bg-[#1d3557] scale-110" : "bg-slate-300"
-              }`}
+              className={`w-2.5 h-2.5 rounded-full transition-all duration-300 cursor-pointer ${index === current ? "bg-[#1d3557] scale-110" : "bg-slate-300"
+                }`}
               onClick={() => api?.scrollTo(index)}
               aria-label={`Go to slide ${index + 1}`}
             />

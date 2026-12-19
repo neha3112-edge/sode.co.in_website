@@ -59,14 +59,14 @@ export default function GlobalCTA({
 
   whatsappPhone = "917065777755",
 
-  whatsappMessage = "I want to know more about the online degree and certification courses offered by SODE.",
+  whatsappMessage = "I want to know more about the online degree and certification programmes offered by SODE.",
 
   brochureButtonText = "Get Brochure",
   applyButtonText = "Apply Now",
 
   applyFormTitle = "Apply Now",
 
-  applyFormSubtitle = "Select your preferred course and start your application journey",
+  applyFormSubtitle = "Select your preferred programme and start your application journey",
 
   applyFormName = "SODE Mobile Bottom Apply Form",
 
@@ -76,7 +76,7 @@ export default function GlobalCTA({
 
   brochureFormTitle = "Download Brochure",
 
-  brochureFormSubtitle = "Select your preferred course to receive the brochure",
+  brochureFormSubtitle = "Select your preferred programme to receive the brochure",
 
   brochureFormName = "SODE Mobile Bottom Brochure Form",
 

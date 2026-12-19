@@ -21,23 +21,19 @@ type LegalDialogType = "disclaimer" | "privacy" | "terms" | null;
 const SODE_COURSE_OPTIONS: FormCourseOption[] = [
   { value: "__DOCTORATE__", label: "Doctorate ━━", disabled: true },
   { value: "DBA", label: "DBA" },
-  { value: "MBA+DBA", label: "MBA + DBA" },
 
-  { value: "__MASTER__", label: "Master ━━", disabled: true },
-  { value: "MBA", label: "MBA" },
-  { value: "MSC", label: "M.Sc. Data Science" },
-  { value: "MSC", label: "M.Sc. Machine Learning & AI" },
-  { value: "DIPLOMA", label: "Executive Diploma in Machine Learning & AI" },
-
-  { value: "__CERTIFICATION__", label: "Certification ━━", disabled: true },
+  { value: "__CERTIFICATION__", label: "Certifications ━━", disabled: true },
   {
     value: "CERTIFICATE",
-    label: "Professional Certificate Programme in HR Management and Analytics",
+    label: "Certificate Programme in Strategic AI for Business Professionals",
   },
   {
     value: "CERTIFICATE",
-    label:
-      "Professional Certificate Programme in Data Science with Generative AI",
+    label: "HRM & Analytics Professional Certificate",
+  },
+  {
+    value: "CERTIFICATE",
+    label: "Professional Certificate Programme in Data Science and Agentic AI",
   },
   {
     value: "CERTIFICATE",
@@ -58,12 +54,12 @@ const SODE_COURSE_OPTIONS: FormCourseOption[] = [
 
   {
     value: "__EXECUTIVE_PROGRAMS__",
-    label: "Executive Programs ━━",
+    label: "Executive Programmes ━━",
     disabled: true,
   },
   {
     value: "PG PROGRAMS",
-    label: "Executive Programme in Generative AI for Leaders",
+    label: "Executive Programme in Generative AI & Agentic AI for Leaders",
   },
   {
     value: "PG PROGRAMS",
@@ -73,27 +69,51 @@ const SODE_COURSE_OPTIONS: FormCourseOption[] = [
     value: "PG PROGRAMS",
     label: "Chief Technology Officer & AI Leadership Programme",
   },
+  {
+    value: "PG PROGRAMS",
+    label: "Chief Data & AI Officer Programme",
+  },
+
+  { value: "__MASTER__", label: "Masters ━━", disabled: true },
+  { value: "MBA", label: "MBA" },
+  { value: "MSC", label: "M.Sc. Data Science" },
+  { value: "MSC", label: "M.Sc. Machine Learning & AI" },
+
+  { value: "__DIPLOMA__", label: "Diploma ━━", disabled: true },
+  {
+    value: "DIPLOMA",
+    label: "Executive Diploma in Machine Learning & Artificial Intelligence",
+  },
+  {
+    value: "DIPLOMA",
+    label: "Executive Diploma in Data Science & Artificial Intelligence",
+  },
+
+  { value: "__DUAL_DEGREE__", label: "Dual Degree ━━", disabled: true },
+  { value: "MBA+DBA", label: "MBA + DBA" },
 ];
 
 const UNIVERSITIES = [
   "Golden Gate University",
-  "Rushford University",
+  "Rushford Business School",
   "ESGCI Paris",
-  "SSBM GENEVA",
+  "SSBM Geneva",
+  "Edgewood University",
   "IIIT Bangalore",
-  "Liverpool Business School",
   "IIM Kozhikode",
+  "Liverpool John Moores University",
   "MICA",
 ];
 
 const PROGRAMS = [
-  "Doctorate · DBA",
-  "Master · MBA",
-  "DBA + MBA Dual",
-  "HR Analytics",
-  "Data Science & AI",
+  "Doctorate (DBA)",
+  "Masters (MBA & M.Sc.)",
+  "Dual Degree (MBA + DBA)",
+  "Diploma Programmes",
   "Certifications",
-  "Executive Programs",
+  "Executive Programmes",
+  "HRM & Analytics",
+  "Data Science & Agentic AI",
 ];
 
 export function MainFooter() {
@@ -329,12 +349,12 @@ export function MainFooter() {
                   Top Universities
                 </h4>
 
-                <ul className="space-y-3.5 text-[14px] font-medium text-gray-700">
+                <ul className="space-y-3 text-[14px] font-medium text-gray-700">
                   {UNIVERSITIES.map((university) => (
                     <li key={university}>
                       <a
-                        href="#prestigious-institutions"
-                        className="transition-colors hover:text-gray-950"
+                        href="#universities"
+                        className="transition-colors hover:text-gray-950 hover:underline underline-offset-4"
                       >
                         {university}
                       </a>
@@ -348,15 +368,15 @@ export function MainFooter() {
               ================================================== */}
               <div className="lg:col-span-3">
                 <h4 className="mb-6 text-[14px] font-extrabold uppercase tracking-wider text-gray-900">
-                  Online Programs
+                  Online Programmes
                 </h4>
 
-                <ul className="space-y-3.5 text-[14px] font-medium text-gray-700">
+                <ul className="space-y-3 text-[14px] font-medium text-gray-700">
                   {PROGRAMS.map((program) => (
                     <li key={program}>
                       <a
-                        href="#premium-programs"
-                        className="transition-colors hover:text-gray-950"
+                        href="#courses"
+                        className="transition-colors hover:text-gray-950 hover:underline underline-offset-4"
                       >
                         {program}
                       </a>
@@ -373,11 +393,11 @@ export function MainFooter() {
                   Get Started
                 </h4>
 
-                <ul className="space-y-3.5 text-[14px] font-medium text-gray-700">
+                <ul className="space-y-3 text-[14px] font-medium text-gray-700">
                   <li>
                     <a
-                      href="#why-choose"
-                      className="transition-colors hover:text-gray-950"
+                      href="#about"
+                      className="transition-colors hover:text-gray-950 hover:underline underline-offset-4"
                     >
                       About Us
                     </a>
@@ -387,7 +407,7 @@ export function MainFooter() {
                     <button
                       type="button"
                       onClick={openExpertForm}
-                      className="cursor-pointer text-left transition-colors hover:text-gray-950"
+                      className="cursor-pointer text-left transition-colors hover:text-gray-950 hover:underline underline-offset-4"
                     >
                       Contact Us
                     </button>
@@ -397,7 +417,7 @@ export function MainFooter() {
                     <button
                       type="button"
                       onClick={openExpertForm}
-                      className="cursor-pointer text-left transition-colors hover:text-gray-950"
+                      className="cursor-pointer text-left transition-colors hover:text-gray-950 hover:underline underline-offset-4"
                     >
                       Book Free Counseling
                     </button>
@@ -405,8 +425,8 @@ export function MainFooter() {
 
                   <li>
                     <a
-                      href="#alumni-voices"
-                      className="transition-colors hover:text-gray-950"
+                      href="#reviews"
+                      className="transition-colors hover:text-gray-950 hover:underline underline-offset-4"
                     >
                       Alumni Voices
                     </a>
@@ -415,7 +435,7 @@ export function MainFooter() {
                   <li>
                     <a
                       href="#faqs"
-                      className="transition-colors hover:text-gray-950"
+                      className="transition-colors hover:text-gray-950 hover:underline underline-offset-4"
                     >
                       FAQs
                     </a>
@@ -429,8 +449,7 @@ export function MainFooter() {
             ================================================== */}
             <div className="flex flex-col items-center justify-between gap-4 border-t border-[#A66E38]/25 pt-6 text-[13.5px] font-medium text-gray-700 md:flex-row">
               <p className="order-2 text-center md:order-1 md:text-left">
-                Copyright 2026 SODE Counseling Services LLP | All Rights
-                Reserved
+                © 2027 SODE Counseling Services LLP | All Rights Reserved
               </p>
 
               <div className="order-1 flex flex-wrap items-center justify-center gap-2 md:order-2">
@@ -483,7 +502,7 @@ export function MainFooter() {
             >
               <FormWrapper
                 title="Talk to Our Experts"
-                subtitle="Select your course and get personalized guidance from our specialists"
+                subtitle="Select your programme and get personalized guidance from our specialists"
                 onClose={closeExpertForm}
                 defaultCourse=""
                 courseOptions={SODE_COURSE_OPTIONS}
@@ -510,7 +529,7 @@ export function MainFooter() {
             }
           }}
         >
-          <div className="max-h-[80vh] space-y-4 overflow-y-auto">
+          <div className="space-y-4">
             {activeDialog === "disclaimer" && (
               <DisclaimerContent onClose={closeLegalDialog} />
             )}

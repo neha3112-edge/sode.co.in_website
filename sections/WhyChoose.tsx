@@ -11,7 +11,7 @@ const reasons = [
   {
     iconSrc: "/assets/images/why-choose-01-69c28580993bb.webp",
     title: "Industry-Aligned Specializations",
-    desc: "Choose relevant domains within the top 1 year MBA programs.",
+    desc: "Choose relevant domains within the top 1 year MBA programmes.",
   },
   {
     iconSrc: "/assets/images/why-choose-02-69c285814da05.webp",
@@ -21,12 +21,12 @@ const reasons = [
   {
     iconSrc: "/assets/images/why-choose-02-69c285814da05.webp",
     title: "Leadership & Strategy Skills",
-    desc: "Build decision-making expertise in a MBA 1 year course.",
+    desc: "Build decision-making expertise in a MBA 1 year programme.",
   },
   {
     iconSrc: "/assets/images/why-choose-03-69c285814b9f8.webp",
     title: "Hands-On Industry Projects",
-    desc: "Solve real challenges in a 1 year program MBA.",
+    desc: "Solve real challenges in a 1 year programme MBA.",
   },
   {
     iconSrc: "/assets/images/why-choose-03-69c285814b9f8.webp",
@@ -43,7 +43,7 @@ export function WhyChoose() {
       <Container>
         <div className="text-center mb-12 md:mb-16 px-4">
           <h2 className="text-2xl md:text-4xl font-bold uppercase tracking-tight leading-snug">
-            Why Choose One Year Online MBA Program?
+            Why Choose One Year Online MBA Programme?
           </h2>
         </div>
 

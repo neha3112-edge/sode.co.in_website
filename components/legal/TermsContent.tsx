@@ -1,9 +1,7 @@
 "use client";
 
-export default function TermsContent({
-    onClose,
-}: {
-    onClose: () => void;
+export default function TermsContent({}: {
+    onClose?: () => void;
 }) {
     return (
         <div className="space-y-5 text-left">
@@ -27,7 +25,7 @@ export default function TermsContent({
             <p className="text-sm text-gray-700 leading-relaxed">
                 We help students and working professionals explore distance and online
                 education options offered by{" "}
-                <strong>UGC-DEB-approved universities</strong>. These terms outline how
+                <strong>UGC-DEB approved universities</strong>. These terms outline how
                 we support the process, particularly when payments and third-party tools
                 are involved.
             </p>
@@ -41,7 +39,7 @@ export default function TermsContent({
                         1. Our Role
                     </h3>
                     <p className="text-sm text-gray-600 leading-relaxed">
-                        We provide information and counselling services only. We are not a
+                        We provide information and counseling services only. We are not a
                         university and do not collect any university fees directly. All
                         academic or admission-related payments must be made to the respective
                         university.
@@ -84,16 +82,6 @@ export default function TermsContent({
                     </p>
                 </div>
 
-            </div>
-
-            {/* CLOSE TEXT */}
-            <div className="text-right pt-2">
-                <span
-                    onClick={onClose}
-                    className="text-blue-600 text-sm cursor-pointer underline"
-                >
-                    Close
-                </span>
             </div>
 
         </div>

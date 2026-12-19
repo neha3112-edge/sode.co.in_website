@@ -29,60 +29,29 @@ const SODE_COURSE_OPTIONS: FormCourseOption[] = [
     label: "DBA",
     brochureUrl: "/assets/pdf/dba_overall.pdf",
   },
-  {
-    value: "MBA+DBA",
-    label: "MBA + DBA",
-    brochureUrl: "/assets/pdf/edgewood_dba_mba.pdf",
-  },
 
   /* =========================
-     MASTER
-  ========================== */
-
-  {
-    value: "__MASTER__",
-    label: "Master ━━",
-    disabled: true,
-  },
-  {
-    value: "MBA",
-    label: "MBA",
-    brochureUrl: "/assets/pdf/mba_overall.pdf",
-  },
-  {
-    value: "MSC",
-    label: "M.Sc. Data Science",
-    brochureUrl: "/assets/pdf/iiitb_msc_ds.pdf",
-  },
-  {
-    value: "MSC",
-    label: "M.Sc. Machine Learning & AI",
-    brochureUrl: "/assets/pdf/iiitb_msc_ml_ai.pdf",
-  },
-  {
-    value: "DIPLOMA",
-    label: "Executive Diploma in Machine Learning & AI",
-    brochureUrl: "/assets/pdf/iiitb_msc_ml_ai.pdf",
-  },
-
-  /* =========================
-     CERTIFICATION
+     CERTIFICATIONS
   ========================== */
 
   {
     value: "__CERTIFICATION__",
-    label: "Certification ━━",
+    label: "Certifications ━━",
     disabled: true,
   },
   {
     value: "CERTIFICATE",
-    label: "Professional Certificate Programme in HR Management and Analytics",
+    label: "Certificate Programme in Strategic AI for Business Professionals",
+    brochureUrl: "/iimk/ai-strategic-course/assets/brochures/main_brochure.pdf",
+  },
+  {
+    value: "CERTIFICATE",
+    label: "HRM & Analytics Professional Certificate",
     brochureUrl: "/assets/pdf/iim_main_brochure.pdf",
   },
   {
     value: "CERTIFICATE",
-    label:
-      "Professional Certificate Programme in Data Science with Generative AI",
+    label: "Professional Certificate Programme in Data Science and Agentic AI",
     brochureUrl: "/assets/pdf/IIITB_PCP_in_DS_with_GI.pdf",
   },
   {
@@ -112,12 +81,12 @@ const SODE_COURSE_OPTIONS: FormCourseOption[] = [
 
   {
     value: "__EXECUTIVE_PROGRAMS__",
-    label: "Executive Programs ━━",
+    label: "Executive Programmes ━━",
     disabled: true,
   },
   {
     value: "PG PROGRAMS",
-    label: "Executive Programme in Generative AI for Leaders",
+    label: "Executive Programme in Generative AI & Agentic AI for Leaders",
     brochureUrl: "/assets/pdf/iiitb_Executive_Program_in_Generative_AI_for_Leaders.pdf",
   },
   {
@@ -129,6 +98,72 @@ const SODE_COURSE_OPTIONS: FormCourseOption[] = [
     value: "PG PROGRAMS",
     label: "Chief Technology Officer & AI Leadership Programme",
     brochureUrl: "/assets/pdf/IIITB_CTOAI_leadership_program.pdf",
+  },
+  {
+    value: "PG PROGRAMS",
+    label: "Chief Data & AI Officer Programme",
+    brochureUrl:
+      "/iim-udaipur/chief-data-and-AI-officer-programme/img/CDAIO_leadership_program.pdf",
+  },
+
+  /* =========================
+     MASTERS
+  ========================== */
+
+  {
+    value: "__MASTER__",
+    label: "Masters ━━",
+    disabled: true,
+  },
+  {
+    value: "MBA",
+    label: "MBA",
+    brochureUrl: "/assets/pdf/mba_overall.pdf",
+  },
+  {
+    value: "MSC",
+    label: "M.Sc. Data Science",
+    brochureUrl: "/assets/pdf/iiitb_msc_ds.pdf",
+  },
+  {
+    value: "MSC",
+    label: "M.Sc. Machine Learning & AI",
+    brochureUrl: "/assets/pdf/iiitb_msc_ml_ai.pdf",
+  },
+
+  /* =========================
+     DIPLOMA
+  ========================== */
+
+  {
+    value: "__DIPLOMA__",
+    label: "Diploma ━━",
+    disabled: true,
+  },
+  {
+    value: "DIPLOMA",
+    label: "Executive Diploma in Machine Learning & Artificial Intelligence",
+    brochureUrl: "/assets/pdf/iiitb_msc_ml_ai.pdf",
+  },
+  {
+    value: "DIPLOMA",
+    label: "Executive Diploma in Data Science & Artificial Intelligence",
+    brochureUrl: "/assets/pdf/IIITB_EPGC_DS_AI.pdf",
+  },
+
+  /* =========================
+     DUAL DEGREE
+  ========================== */
+
+  {
+    value: "__DUAL_DEGREE__",
+    label: "Dual Degree ━━",
+    disabled: true,
+  },
+  {
+    value: "MBA+DBA",
+    label: "MBA + DBA",
+    brochureUrl: "/assets/pdf/edgewood_dba_mba.pdf",
   },
 ];
 
@@ -161,7 +196,7 @@ export default function Page() {
         <FloatingButton
           courseOptions={SODE_COURSE_OPTIONS}
           title="Get Scholarship Coupon Code"
-          subtitle="Select your course and our academic experts will contact you"
+          subtitle="Select your programme and our academic experts will contact you"
           formNameOverride="SODE Scholarship Floating Form"
           sourceOverride="SODE"
           utmSourceFallback="Organic"
@@ -191,12 +226,12 @@ export default function Page() {
           brochureButtonText="Get Brochure"
           applyButtonText="Apply Now"
           applyFormTitle="Apply Now"
-          applyFormSubtitle="Select your preferred course and start your application journey"
+          applyFormSubtitle="Select your preferred programme and start your application journey"
           applyFormName="SODE Mobile Bottom Apply Form"
           applySubmitButtonText="Apply Now"
           applySubmitButtonClassName="bg-[#0f3b8c] hover:bg-[#0c2e6f]"
           brochureFormTitle="Download Brochure"
-          brochureFormSubtitle="Select your preferred course to receive the brochure"
+          brochureFormSubtitle="Select your preferred programme to receive the brochure"
           brochureFormName="SODE Mobile Bottom Brochure Form"
           brochureSubmitButtonText="Download Brochure"
           brochureSubmitButtonClassName="bg-[#0f3b8c] hover:bg-[#0c2e6f]"
